@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment 8.2.3 Matrix Transpose", "Assignment 8.2.3 Matrix Transpose.csproj", "{1E8A68CC-D2CF-4CBD-8BD4-918A62F3405C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E8A68CC-D2CF-4CBD-8BD4-918A62F3405C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E8A68CC-D2CF-4CBD-8BD4-918A62F3405C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E8A68CC-D2CF-4CBD-8BD4-918A62F3405C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E8A68CC-D2CF-4CBD-8BD4-918A62F3405C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C817D428-44B6-4B0C-B70D-F793E09DD1AC}
+	EndGlobalSection
+EndGlobal
